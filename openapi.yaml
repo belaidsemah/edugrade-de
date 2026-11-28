@@ -1,0 +1,29 @@
+openapi: 3.0.0
+info:
+  title: EduGrade API
+  version: 1.0.0
+servers:
+  - url: http://127.0.0.1:5000
+paths:
+  /login:
+    post:
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                username: { type: string }
+                password: { type: string }
+      responses:
+        "200": { description: OK }
+  /api/grades/{id}:
+    get:
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: { type: integer }
+      responses:
+        "200": { description: OK }
