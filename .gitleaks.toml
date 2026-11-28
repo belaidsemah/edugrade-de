@@ -1,0 +1,4 @@
+title = "EduGrade gitleaks config"
+
+[extend]
+useDefault = true
